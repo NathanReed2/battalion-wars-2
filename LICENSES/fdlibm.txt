@@ -1,0 +1,38 @@
+Sun Microsystems' fdlibm notice
+===============================
+
+fdlibm (Freely Distributable LIBM, Sun Microsystems) is the origin of the MSL math code in the e_*, k_*, s_* and w_*
+files under src/MSL_C/PPCEABI/bare/H/ and of include/MSL/internal/fdlibm.h. The notice comes in the forms below
+(1993 in the older files, 2004 in the newer ones and fdlibm.h, k_tan.c with its own 2004 wording); each file keeps
+its form verbatim at its top.
+
+Form of 1993 (fdlibm 5.x's older files):
+
+====================================================
+Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+
+Developed at SunSoft, a Sun Microsystems, Inc. business.
+Permission to use, copy, modify, and distribute this
+software is freely granted, provided that this notice
+is preserved.
+====================================================
+
+Form of 2004 (fdlibm 5.3's newer files, and fdlibm.h):
+
+====================================================
+Copyright (C) 2004 by Sun Microsystems, Inc. All rights reserved.
+
+Permission to use, copy, modify, and distribute this
+software is freely granted, provided that this notice
+is preserved.
+====================================================
+
+Form of k_tan.c (fdlibm 5.3):
+
+====================================================
+Copyright 2004 Sun Microsystems, Inc.  All Rights Reserved.
+
+Permission to use, copy, modify, and distribute this
+software is freely granted, provided that this notice
+is preserved.
+====================================================
